@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment
+.env
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated binaries / tools
+bin/
+
+# Temporary working directories
+temp_unpacked/
+patched_signed/
+
+# Output / intermediate files
+repacked.apk
+patched_app.apk
+*.apk
+*.idsig
